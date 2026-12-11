@@ -31,7 +31,7 @@ Home Assistant custom integration for **APstorage ELS-11.4 and ELT-12** battery 
 6. Search for "APstorage Modbus" and install
 7. Restart Home Assistant
 
-Dependencies (pymodbus==3.11.2) will be installed automatically.
+Dependencies (pymodbus>=3.11.2) will be installed automatically.
 
 ## Configuration
 
